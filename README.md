@@ -10,7 +10,7 @@ The project includes:
 ## Files
 
 - `layer.py` — custom layers such as residual blocks, gating, self-attention, and fusion modules
-- `DPF.py` — main training and experiment script
+- `PPF.py` — main training and experiment script
 - `data.py` — data loading and preprocessing functions
 
 ## Features
