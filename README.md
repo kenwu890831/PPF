@@ -1,6 +1,6 @@
-# DDF
+# PPF
 
-This repository contains the implementation of an **Origin–Destination Demand Prediction (ODDP)** model using **TensorFlow / Keras**.
+This repository contains the implementation of an **PPF** model using **TensorFlow / Keras**.
 
 The project includes:
 - custom neural network layers
@@ -34,7 +34,7 @@ pip install tensorflow keras numpy pandas matplotlib
 Run the training script:
 
 ```bash
-python DPF.py
+python PPF.py
 ```
 
 ## Notes
